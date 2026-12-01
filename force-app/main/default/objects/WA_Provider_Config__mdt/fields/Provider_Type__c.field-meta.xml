@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Provider_Type__c</fullName>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Provider Type</label>
+    <required>true</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Meta Cloud</fullName>
+                <default>true</default>
+                <label>Meta Cloud</label>
+            </value>
+            <value>
+                <fullName>Gupshup</fullName>
+                <default>false</default>
+                <label>Gupshup</label>
+            </value>
+            <value>
+                <fullName>Interakt</fullName>
+                <default>false</default>
+                <label>Interakt</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
