@@ -7,5 +7,6 @@
     <permissionSets>WA_ProviderConfig_Admin</permissionSets>
     <permissionSets>WA_Session_Admin</permissionSets>
     <permissionSets>WA_Template_Admin</permissionSets>
+    <permissionSets>WA_WebhookEvent_Admin</permissionSets>
     <status>Updated</status>
 </PermissionSetGroup>
