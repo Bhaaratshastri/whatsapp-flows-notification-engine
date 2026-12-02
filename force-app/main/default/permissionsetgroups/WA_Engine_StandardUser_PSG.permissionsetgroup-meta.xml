@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>WA Engine StandardUser PSG</label>
+    <permissionSets>WA_MessageLog_StdUser</permissionSets>
+    <permissionSets>WA_Session_StdUser</permissionSets>
+    <permissionSets>WA_Template_StdUser</permissionSets>
+    <status>Updated</status>
+</PermissionSetGroup>
