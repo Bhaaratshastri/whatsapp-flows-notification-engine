@@ -3,7 +3,9 @@
     <hasActivationRequired>false</hasActivationRequired>
     <label>WA Engine Admin PSG</label>
     <permissionSets>WA_FlowMapping_Admin</permissionSets>
+    <permissionSets>WA_MessageLog_Admin</permissionSets>
     <permissionSets>WA_ProviderConfig_Admin</permissionSets>
+    <permissionSets>WA_Session_Admin</permissionSets>
     <permissionSets>WA_Template_Admin</permissionSets>
     <status>Updated</status>
 </PermissionSetGroup>
