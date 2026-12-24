@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Operation_Type__c</fullName>
+    <label>Operation Type</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Insert</fullName>
+                <default>false</default>
+                <label>Insert</label>
+            </value>
+            <value>
+                <fullName>Update By Context Record</fullName>
+                <default>false</default>
+                <label>Update By Context Record</label>
+            </value>
+            <value>
+                <fullName>Upsert By External ID</fullName>
+                <default>false</default>
+                <label>Upsert By External ID</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
